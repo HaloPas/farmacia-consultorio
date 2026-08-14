@@ -1,0 +1,18 @@
+# Dependencias
+vendor/
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.local
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
